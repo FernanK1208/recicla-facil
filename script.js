@@ -182,9 +182,17 @@ accessibilityButton.addEventListener("click", () => {
     accessibilityButton.setAttribute("aria-expanded", String(!isOpen));
 });
 
+
 increaseFont.addEventListener("click", () => {
     if (fontSize < 150) {
         fontSize += 10;
+        document.documentElement.style.fontSize = fontSize + "%";
+    }
+});
+
+decreaseFont.addEventListener("click", () => {
+    if (fontSize > 80) {
+        fontSize -= 10;
         document.documentElement.style.fontSize = fontSize + "%";
     }
 });
